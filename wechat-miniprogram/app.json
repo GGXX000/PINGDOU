@@ -1,0 +1,14 @@
+{
+  "pages": [
+    "pages/index/index"
+  ],
+  "window": {
+    "navigationBarBackgroundColor": "#102437",
+    "navigationBarTextStyle": "white",
+    "navigationBarTitleText": "拼豆小工坊",
+    "backgroundColor": "#102437",
+    "backgroundTextStyle": "light"
+  },
+  "style": "v2",
+  "sitemapLocation": "sitemap.json"
+}

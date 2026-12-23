@@ -1,0 +1,83 @@
+# Publish the application files, not other top-level local data.
+/*
+!/.gitignore
+!/README.md
+!/LICENSE
+!/index.html
+!/package.json
+!/package-lock.json
+!/run.command
+!/setup.command
+!/tsconfig.json
+!/tsconfig.build.json
+!/scripts/
+!/src/
+!/examples/
+!/wechat-miniprogram/
+
+/examples/*
+!/examples/sample_pattern.svg
+
+# Dependencies
+node_modules/
+
+# Generated artifacts
+dist/
+generated/*
+!generated/.gitkeep
+
+# Local npm configuration and caches
+.npmrc
+.npm-cache/
+.npm/
+
+# Logs
+*.log
+*.err
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# Environment files
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.p12
+*.pfx
+
+# WeChat developer settings contain account-specific information.
+/wechat-miniprogram/project.config.json
+/wechat-miniprogram/project.private.config.json
+
+# TypeScript / Vite caches
+*.tsbuildinfo
+.vite/
+.cache/
+coverage/
+playwright-report/
+test-results/
+
+# OS and editor files
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+
+# Local screenshots and smoke-test artifacts
+release-smoke*.png
+*_release_smoke.png
+*.local
+*.local.*
+
+# Retained local assets from the previous PINGDOU prototype.
+.venv/
+palettes/
+projects/
+exports/
+MARD色号.xlsx
+assets/
+config/
+docs/

@@ -1,0 +1,9 @@
+{
+  "desc": "拼豆小工坊微信小程序",
+  "rules": [
+    {
+      "action": "allow",
+      "page": "pages/index/index"
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+page {
+  background: #102437;
+  color: #1d2935;
+  font-family: -apple-system, BlinkMacSystemFont, "PingFang SC", "Helvetica Neue", sans-serif;
+}
+
+button::after {
+  border: 0;
+}
+
+scroll-view {
+  box-sizing: border-box;
+}
